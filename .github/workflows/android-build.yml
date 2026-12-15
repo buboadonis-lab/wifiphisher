@@ -13,7 +13,7 @@ jobs:
       - name: Checkout Code
         uses: actions/checkout@v3
         with:
-          # Use the PAT for writing if needed
+          # Use the PAT to ensure we have write access
           persist-credentials: true
 
       - name: Set up JDK 17
