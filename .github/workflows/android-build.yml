@@ -12,6 +12,9 @@ jobs:
     steps:
       - name: Checkout Code
         uses: actions/checkout@v3
+        with:
+          # Use the PAT for writing if needed
+          persist-credentials: true
 
       - name: Set up JDK 17
         uses: actions/setup-java@v3
@@ -47,4 +50,4 @@ jobs:
             - Deauth Packet Injection
             - Credential Sniffing
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.MY_PAT }}
